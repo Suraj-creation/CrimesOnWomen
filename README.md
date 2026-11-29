@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Crimes Against Women · Exploratory Data Analysis project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Magnifier and report representing analysis of reported crimes" width="220">
 </p>
 
 <h1 align="center">Crimes Against Women · Exploratory Data Analysis</h1>
